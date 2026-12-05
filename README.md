@@ -1,2 +1,4 @@
-# PakKom Workspace 1.4.0 Fusion
+# PakKom Workspace 1.4.1 Fusion
 Upload seluruh file ke repository GitHub Pages yang sama. Backup terenkripsi dahulu. Data lokal dan Vault memakai key lama; proyek dan kode tetap dalam backup, tidak tampil di navigasi. Beranda: dropdown workspace, swipe area kosong, titik navigasi, pencarian, dock tambah. Ikon memakai layanan favicon Google (hostname dikirim ke Google); fallback lokal. Sinkronisasi cloud belum tersedia. Tools masih catatan dan riwayat. Update melalui Setelan atau recovery.html. Uji perangkat nyata diperlukan.
+
+Fusion Refined: ikon SVG outline, shortcut rata tengah, logo manual PNG/JPEG/WebP diperkecil ke 96 px, favicon langsung dari origin HTTPS dengan fallback Google dan inisial. Permintaan ikon dapat menghubungi situs eksternal; tidak membaca halaman atau manifest lintas origin. Cadangan/Vault mempertahankan logo manual. Sinkronisasi cloud belum tersedia.

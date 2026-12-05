@@ -1,4 +1,4 @@
-const VERSION='1.4.0',BASE=self.registration.scope,CACHE='pakkom-workspace-'+VERSION+'-'+BASE;
+const VERSION='1.4.1',BASE=self.registration.scope,CACHE='pakkom-workspace-'+VERSION+'-'+BASE;
 const FILES=['index.html','style.css','app.js','projects.js','security.js','manifest.json','icon-192.png','icon-512.png','update.js','recovery.html','recovery.js'];
 const urls=FILES.map(f=>new URL(f,BASE).href);
 self.addEventListener('install',e=>e.waitUntil((async()=>{const r=await fetch(new URL('version.json',BASE),{cache:'no-store'});if(!r.ok)throw Error('Manifest unavailable');const v=await r.json();if(v.version!==VERSION)throw Error('Deployment not ready');const c=await caches.open(CACHE);try{for(const name of FILES){const url=new URL(name,BASE);const f=await fetch(url,{cache:'reload'});if(!f.ok)throw Error(name);const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',await f.clone().arrayBuffer())),b=>b.toString(16).padStart(2,'0')).join('');if(hash!==v.files[name])throw Error('Mismatch '+name);await c.put(url,f);}}catch(err){await caches.delete(CACHE);throw err;}})()));
