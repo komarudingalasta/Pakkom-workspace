@@ -22,3 +22,6 @@ Fusion Refined: ikon SVG outline, shortcut rata tengah, logo manual PNG/JPEG/Web
 - New manual logos choose smaller PNG/WebP; existing logos unchanged. Automatic favicon URLs remain derived from shortcut URLs.
 - Session counters estimate attempted Firestore reads/writes and payload bytes, not project billing. Check Firebase Console Usage for actual project totals.
 - Existing one-document schema and rules unchanged; no network delta sync (full document payload on change). No live Firebase or device load test performed.
+
+## 1.4.5 Firebase Connected Edition
+Public Firebase Web API key, project ID and Google OAuth client ID configured for pakkom-workspace. No client secret included. Upload runtime files and version.json to the existing GitHub Pages repository. Existing Firestore rules remain unchanged. Verify Google OAuth audience/publishing status for public users. Test sign-in in Safari/Chrome and standalone PWA separately, and test sync with two devices. Live authentication and database tests have not been performed.
