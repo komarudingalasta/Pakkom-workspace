@@ -6,7 +6,7 @@ async function checkUpdate(manual=false){
  if(checking||applying)return;if(!manual&&Date.now()-lastCheck<60000)return;
  checking=true;lastCheck=Date.now();try{
  updateRegistration=updateRegistration||await navigator.serviceWorker.getRegistration();if(!updateRegistration)throw Error();
- const response=await fetch('./version.json?fresh='+Date.now(),{cache:'no-store'});if(!response.ok)throw Error();const remote=await response.json();await updateRegistration.update();if(updateRegistration.waiting&&navigator.serviceWorker.controller)offerUpdate();else if(manual)alert(updateRegistration.installing?'Pembaruan sedang diperiksa atau diunduh. Notifikasi akan muncul saat siap.':(remote.version==='1.3.2'?'Versi server dan aplikasi sama: 1.3.2.':'Versi server: '+remote.version+'. Belum siap dipasang. Gunakan Pemulihan update jika tetap gagal.'));
+ const response=await fetch('./version.json?fresh='+Date.now(),{cache:'no-store'});if(!response.ok)throw Error();const remote=await response.json();await updateRegistration.update();if(updateRegistration.waiting&&navigator.serviceWorker.controller)offerUpdate();else if(manual)alert(updateRegistration.installing?'Pembaruan sedang diperiksa atau diunduh. Notifikasi akan muncul saat siap.':(remote.version==='1.4.0'?'Versi server dan aplikasi sama: 1.4.0.':'Versi server: '+remote.version+'. Belum siap dipasang. Gunakan Pemulihan update jika tetap gagal.'));
  }catch{if(manual)alert('Tidak dapat memeriksa pembaruan. Pastikan koneksi internet aktif.');}finally{checking=false;}
 }
 async function applyUpdate(){
