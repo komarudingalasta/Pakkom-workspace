@@ -28,3 +28,10 @@ Public Firebase Web API key, project ID and Google OAuth client ID configured fo
 
 ## 1.4.8 Ultra Smart Sync
 Interval lokal 5/15/60 menit atau manual. Pemeriksaan saat fokus/online, bukan polling. Perubahan dibatch 5 detik kecuali mode manual. Timestamp pemeriksaan disimpan per akun. Tidak ada retry otomatis tanpa batas; kegagalan tetap menyimpan perubahan lokal. Google GIS membutuhkan inline style; script CSP tetap dibatasi. Rules dan konfigurasi Firebase tidak berubah. Uji perangkat langsung masih diperlukan.
+
+## 1.4.9 Smart & Stable
+- Merge per field, deletion wins against concurrent edit, conditional write retry on conflict. Same-field conflict prefers local change; no polling.
+- Account transition resets workspace selection and blocks login during active sync. Existing per-account local storage retained.
+- Long press (550 ms), context menu, reorder dialog with pointer drag and arrow fallback, 8-second undo for individual shortcut deletion.
+- GitHub Pages avoids generic host favicon; icon memory bounded. No Firestore rules changes.
+- Back up before deployment. Test real Android/iOS and simultaneous account sync before public release.
