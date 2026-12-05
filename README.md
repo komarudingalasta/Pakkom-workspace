@@ -23,8 +23,8 @@ Fusion Refined: ikon SVG outline, shortcut rata tengah, logo manual PNG/JPEG/Web
 - Session counters estimate attempted Firestore reads/writes and payload bytes, not project billing. Check Firebase Console Usage for actual project totals.
 - Existing one-document schema and rules unchanged; no network delta sync (full document payload on change). No live Firebase or device load test performed.
 
-## 1.4.7 Firebase Connected Edition
+## 1.4.8 Firebase Connected Edition
 Public Firebase Web API key, project ID and Google OAuth client ID configured for pakkom-workspace. No client secret included. Upload runtime files and version.json to the existing GitHub Pages repository. Existing Firestore rules remain unchanged. Verify Google OAuth audience/publishing status for public users. Test sign-in in Safari/Chrome and standalone PWA separately, and test sync with two devices. Live authentication and database tests have not been performed.
 
-## 1.4.7 Ultra Smart Sync
+## 1.4.8 Ultra Smart Sync
 Interval lokal 5/15/60 menit atau manual. Pemeriksaan saat fokus/online, bukan polling. Perubahan dibatch 5 detik kecuali mode manual. Timestamp pemeriksaan disimpan per akun. Tidak ada retry otomatis tanpa batas; kegagalan tetap menyimpan perubahan lokal. Google GIS membutuhkan inline style; script CSP tetap dibatasi. Rules dan konfigurasi Firebase tidak berubah. Uji perangkat langsung masih diperlukan.
