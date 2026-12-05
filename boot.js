@@ -1,0 +1,2 @@
+start();
+Sync.restore();

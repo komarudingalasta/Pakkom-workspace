@@ -1,17 +1,20 @@
 {
-  "version": "1.4.1",
+  "version": "1.4.4",
   "files": {
-    "index.html": "31f81e6c05567dd2d3d40c6a628e62d5cf81813f16c8c2d0743a9c480df1470d",
+    "index.html": "a993a13fc066ab8cb5e0e57dcd6827ef0f422ed04d1c3385a8d2b10025b8b2f6",
     "style.css": "11a3e420a7d4df1d232ee35e4b0e36ed830c52f4af2ae0ee187a06ced530d64e",
-    "app.js": "11ba173f22c6ab53b5eb34e9178d61c31d78095a0921e47870620cf362c03753",
+    "app.js": "e3ba53c36fabb4f6df6af6a92cd57ed92c81e222af8f91f1c8f4f88e4fe41bcc",
     "projects.js": "2bb6f0f956cc364879dd6956ae7ac4c1b3f863db0a6c736490445f9590b23774",
     "security.js": "c8e46e651718c8a84f1e0434ed560a3bd2dc14521e7705c3f3ac0a04dc956932",
     "manifest.json": "5e9ac4469f63a8ba068ac9b9cd37209b96ff9dfdb916b07bb7b178ea7d089029",
     "icon-192.png": "14d45e39e83d881e3a29e984215f5f9d1d51d502223731556ff3a66ad38a0457",
     "icon-512.png": "3898b47846e44eff83a4ec497f90bd20f246b902ba828f1b779e5cef92082ab1",
-    "update.js": "7f324932bb500e1b23fc8c1c8d6f61c85735f54dfbf6540f01bd6270cad77e86",
+    "update.js": "7df33e27b7201c43dfa9cf0e3c4ad382808c450d28dcb6af1fc16ce7d1450e83",
     "recovery.html": "5bfe2b8500fb3fa1346a6f17b8eedbf30439b3e4f6183e83d0f3dff63b6738c7",
     "recovery.js": "15409fc6e628c7fe45737c20f4eaa4ec6c70297b2a0fe93b219bb1ec5cb8346b",
-    "sw.js": "d3f368aaf90b7ece99cf151b94c7ae619d70f4fb6a3327d0c52d97733766ae0a"
+    "sync-config.js": "41a1ebac45828a6ad8d01221e4803c0f07666359c60d9cdc5469cc4784362cbb",
+    "sync.js": "fee98b1f52a610c5bc03c5221338127c789aba5f8e320e97a914957e63d74570",
+    "boot.js": "aabfa12e1a193d72190bd12fd15e2da90bcf1f1a44835db43673eda2a5725c68",
+    "sw.js": "d65f0d4d792ad8043d9a10b82bbec401989c7c537e21ef4ee7534ef460efe492"
   }
 }
