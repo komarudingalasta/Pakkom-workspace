@@ -1,9 +1,9 @@
 {
-  "version": "1.5.0",
+  "version": "1.5.1",
   "files": {
-    "index.html": "1a7d73d6a37ac4b7618d865b51d3aa4cdff724fd50d35f4538a39485b93ace81",
-    "style.css": "e4be1550e4b678291f1f4d5111ecdf6a466c1949a5f300e746a52963e36c4170",
-    "app.js": "529aebbaff27f0a529e1713880eefdd22ff5a16eb084ef2d6970b0dce3abb453",
+    "index.html": "ad0ece9ece35eccb05e3bab7a4f6586304727a691f7da66ec386002adde3f2eb",
+    "style.css": "53b1ed07c1e7a7e715c05562a60ce5abc9e41fed98c593e8766cf57c7fab3cc7",
+    "app.js": "807627cf7d348c87883f7269927197e91b63066384110a96701ad7cb955f1aa1",
     "projects.js": "2bb6f0f956cc364879dd6956ae7ac4c1b3f863db0a6c736490445f9590b23774",
     "security.js": "c8e46e651718c8a84f1e0434ed560a3bd2dc14521e7705c3f3ac0a04dc956932",
     "manifest.json": "5e9ac4469f63a8ba068ac9b9cd37209b96ff9dfdb916b07bb7b178ea7d089029",
@@ -20,6 +20,6 @@
     "icons/github.svg": "9540ced42522a19a6dc65adbff859dfb89c88d188c640eeb606664b860f618a0",
     "icons/drive.svg": "76c07b4ea7a9f9aae375ed5c8bbd6b255b40f08a4624a2bcd22d37289863da69",
     "icons/youtube.svg": "a503c075694b6ca402291940e10ae296ef8dca6e981ee5fb011dee55b6edc9da",
-    "sw.js": "edc4e01759c964cc4cdfffaf48b901c8298c0c9e4c3b3bfa3a62a83c833e283b"
+    "sw.js": "605d8d7ed1b11581f257ada724e1aa2f60a202698a66e57358a6bc6ba55cfe2a"
   }
 }
